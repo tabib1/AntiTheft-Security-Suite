@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">FP-AntiTheft-Tabib</string>
+
+
+        <string name="header_title">Anti-Theft Security</string>
+        <string name="header_subtitle">Activate detectors below</string>
+
+        <string name="title_pocket">Pocket Detection</string>
+        <string name="desc_pocket">Alarms when removed from pocket</string>
+
+        <string name="title_charger">Charger Detection</string>
+        <string name="desc_charger">Alarms when charger disconnected</string>
+
+        <string name="title_motion">Motion Detection</string>
+        <string name="desc_motion">Alarms when device is moved</string>
+
+        <string name="footer_stop_instruction">To stop alarm: Unlock your device</string>
+
+        <string name="notif_channel_name">Anti-Theft Active Services</string>
+        <string name="notif_channel_desc">Shows when theft detection is active</string>
+
+        <string name="service_pocket_title">Pocket Detection Active</string>
+        <string name="service_charger_title">Charger Detection Active</string>
+        <string name="service_motion_title">Motion Detection Active</string>
+        <string name="service_active_body">Detector is active</string>
+
+        <string name="toast_arming">Arming in 3 seconds… Place device down.</string>
+        <string name="toast_permission_denied">Permission denied. Background features disabled.</string>
+
+        <string name="perm_title">Permission Required</string>
+        <string name="perm_rationale">The app needs notification access to show you the security status icon.</string>
+        <string name="btn_grant">Grant</string>
+        <string name="btn_cancel">Cancel</string>
+</resources>
